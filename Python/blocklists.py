@@ -18,10 +18,10 @@
 
 # Blocklist Downloader and Parser
 
-from requests import get
 from re import I, compile
-from tarfile import TarFile
+from requests import get
 from sys import exit, stderr
+from tarfile import TarFile
 from traceback import format_exc
 from argparse import ArgumentParser
 from urllib.request import getproxies
